@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="utf-8">
+    <title>GITS</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.4/font/bootstrap-icons.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js"></script>
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="style.css" rel="stylesheet">
+    
+    <style>
+       
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #333;
+    }
+
+    .feature-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 30px;
+      padding: 60px 8%;
+    }
+    
+
+    
+
+    .feature-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 30px;
+      padding: 60px 8%;
+    }
+
+    /* Left text column */
+    .feature-text {
+      flex: 1 1 45%;
+      min-width: 280px;
+    }
+
+    .feature-text h1 {
+      color: #001064;
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .feature-text p {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    /* Right stats column */
+    .feature-stats {
+      flex: 1 1 45%;
+      min-width: 280px;
+      display:flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .counters {
+     display: flex;
+     flex-direction: row;
+     gap: 10px;
+    }
+
+    .counter-box {
+      width: 300px;
+      flex: 1 1 45%;
+      background: #f5f7fb;
+      border: 2px solid #001064;
+      border-radius: 10px;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .counter-box h1 {
+      font-size: 2rem;
+      margin: 0;
+      color: #ae2aa3;
+    }
+
+    .counter-box p {
+      margin: 10px 0 0;
+      color: #001064;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+
+    /* Progress bars */
+    .progress-container {
+      margin-left: 25px;
+      margin-right: 25px;
+      margin-bottom: 25px;
+      width: 450px;
+      flex: 1 1 45%;
+      background: #f5f7fb;
+      border: 2px solid #001064;
+      border-radius: 10px;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .progress-item .label {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      font-weight: bold;
+      color: #001064;
+    }
+
+    .progress {
+      background: #e1e5ee;
+      border-radius: 6px;
+      height: 12px;
+      overflow: hidden;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: #23ff0f;
+      transition: width 1.5s ease;
+    }
+
+    @media (max-width: 768px) {
+      .feature-section {
+        flex-direction: column;
+        padding: 40px 5%;
+      }
+
+      .counters {
+        flex-direction: column;
+      }
+
+      .counter-box {
+        width: 100%;
+      }
+    }
+   /* Active link style */
+        .active {
+           
+            font-weight: bold;
+        }
+        .navbar-nav .nav-link.active {
+    color: #0fff0f !important;   /* highlight color */
+    font-weight: bold;
+    border-bottom: 2px solid #22ee25;
+}
+
+    </style>
+
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Topbar Start -->
+    <div class="container-fluid top  text-success d-none d-lg-flex wow  fadeIn" data-wow-delay="0.1s">
+        <div class="container-fluid py-3">
+            <div class="d-flex align-items-center ">
+                <div class="sidelogo">
+                    <img src="logo.svg" alt="Logo" class="logoword">
+                     <a href="index.html">
+                         <h2 class="navword  tagline fw-bold m-0 ">GITS</h2>
+                    
+                    </a>
+                </div>
+                
+                <div class="ms-auto d-flex align-items-center">
+                    <small class="ms-4"><i class="fa fa-map-marker-alt me-3"></i>Nandyal, Kurnool</small>
+                    <small class="ms-4"><i class="fa fa-envelope me-3"></i>gits.send@gmail.com</small>
+                    <small class="ms-4"><i class="fa fa-phone-alt me-3"></i>+91 94940 46448</small>
+                    <div class="ms-3 d-flex ">
+                        <a class="btn btn1 btn-sm-square btn-success text-white ms-2" href=""><i
+                                class="fab fa-facebook-f "></i></a>
+                        <a class="btn btn1 btn-sm-square btn-success text-white ms-2" href=""><i
+                                class="fab fa-twitter"></i></a>
+                        <a class="btn  btn1 btn-sm-square btn-success text-white ms-2" href=""><i
+                                class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+
+   <!-- Navbar Start -->
+<div class="container-fluid navcolor sticky-top wow fadeIn" data-wow-delay="0.1s">
+    <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg navcolor navbar-light p-lg-0">
+            <a href="index.html" class="navbar-brand d-lg-none">
+                <h1 class="fw-bold m-0">GITS</h1>
+            </a>
+            <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse"
+                data-bs-target="#navbarCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav">
+                    <a href="index.html" class="nav-item nav-link text-white">Home</a>
+                    <a href="about.html" class="nav-item nav-link text-white">About</a>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle text-white" data-bs-toggle="dropdown">Services</a>
+                        <div class="dropdown-menu bg-light rounded-0 rounded-bottom m-0">
+                            <a href="Training&intern.html" class="dropdown-item">Training & Internship</a>
+                            <a href="Webdev.html" class="dropdown-item">Web Development</a>
+                            <a href="Mobileapp.html" class="dropdown-item">Mobile Apps</a>
+                        </div>
+                    </div>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle text-white" data-bs-toggle="dropdown">Careers</a>
+                        <div class="dropdown-menu bg-light rounded-0 rounded-bottom m-0">
+                            <a href="internoppur.html" class="dropdown-item">Internship Opportunities</a>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="nav-item nav-link text-white">Contact</a>
+                </div>
+                <div class="ms-auto d-none d-lg-block">
+                    <a href="#appointment" class="btn btn3 py-2 px-3">Get In Touch</a>
+                </div>
+            </div>
+        </nav>
+    </div>
+</div>
+<!-- Navbar End -->
+    <!-- Carousel Start -->
+     <div class="logosection"> 
+        <div class="carousel">
+            <img src="logo.svg" alt="Logo" class="logo">
+            <h1 class="gitsword">GITS</h1>
+        
+        </div>
+        
+    </div>
+    
+    
+
+
+    <!-- Carousel End -->
+
+
+    <!-- About Start -->
+      <section class="about-section">
+    <div class="container-fluid">
+      <div class="row justify-content-center align-items-center">
+        <div class="col-11 col-xl-9">
+          <div class="glass-card row g-4 g-lg-5 align-items-center">
+            <!-- Left Content -->
+            <div class="col-lg-6 pe-lg-4">
+              <h1 class="subtitle">Empowering Minds, Shaping Futures</h1>
+              <p class="description-text">
+                We are dedicated to revolutionizing education through innovative learning solutions.
+                Our platform combines cutting-edge technology with proven pedagogical methods to create
+                engaging, effective, and accessible educational experiences for learners worldwide.
+              </p>
+              <p class="description-text">
+                Founded by educators and technologists, we believe that quality education should be
+                available to everyone, everywhere. Our mission is to break down barriers to learning
+                and unlock human potential through personalized, interactive educational content.
+              </p>
+
+              <a href="#" class="cta-button">
+                <i class="bi bi-play-circle me-2"></i>Start Learning Today
+              </a>
+            </div>
+
+            <!-- Right SVG Image -->
+            <div class="col-lg-6 ps-lg-4">
+              <div class="custom-svg-container" style="text-align:center;">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 1080 1080"
+                  width="400"
+                  height="400"
+                  preserveAspectRatio="xMidYMid meet"
+                  class="animated-svg"
+                  role="img"
+                  aria-label="FIZZ YOUR BIZ Logo Animation"
+                >
+                  <defs>
+                    <clipPath id="__lottie_element_444">
+                      <rect width="1080" height="1080" x="0" y="0" />
+                    </clipPath>
+                    <linearGradient
+                      id="__lottie_element_447"
+                      spreadMethod="pad"
+                      gradientUnits="userSpaceOnUse"
+                      x1="115"
+                      y1="-4"
+                      x2="246"
+                      y2="182"
+                    >
+                      <stop offset="0%" stop-color="rgb(230,167,254)" />
+                      <stop offset="50%" stop-color="rgb(221,134,253)" />
+                      <stop offset="100%" stop-color="rgb(211,102,253)" />
+                    </linearGradient>
+                    <linearGradient
+                      id="__lottie_element_450"
+                      spreadMethod="pad"
+                      gradientUnits="userSpaceOnUse"
+                      x1="25"
+                      y1="54"
+                      x2="206"
+                      y2="0"
+                    >
+                      <stop offset="0%" stop-color="rgb(117,69,204)" />
+                      <stop offset="50%" stop-color="rgb(73,44,188)" />
+                      <stop offset="100%" stop-color="rgb(30,18,173)" />
+                    </linearGradient>
+                  </defs>
+                  <g clip-path="url(#__lottie_element_444)">
+                    <g
+                      class="circle-back"
+                      transform="matrix(5.72,0,0,5.72,-99.47,-97.58)"
+                      opacity="1"
+                      style="display: block;"
+                    >
+                      <path
+                        fill="url(#__lottie_element_450)"
+                        fill-opacity="1"
+                        d="M20,111.79 C20,162.49 61.1,203.59 111.8,203.59 C162.49,203.59 203.59,162.49 203.59,111.79 C203.59,61.1 162.49,20 111.8,20 C61.1,20 20,61.1 20,111.79z"
+                      />
+                    </g>
+                    <g
+                      class="circle-front"
+                      transform="matrix(4.77,0,0,4.77,4.96,96.95)"
+                      opacity="1"
+                      style="display: block;"
+                    >
+                      <path
+                        fill="url(#__lottie_element_447)"
+                        fill-opacity="1"
+                        d="M20,111.79 C20,162.49 61.1,203.59 111.8,203.59 C162.49,203.59 203.59,162.49 203.59,111.79 C203.59,61.1 162.49,20 111.8,20 C61.1,20 20,61.1 20,111.79z"
+                      />
+                    </g>
+                  </g>
+
+                  <!-- Animating text by letters using tspan with opacity -->
+                  <text
+                    x="50%"
+                    y="50%"
+                    text-anchor="middle"
+                    dominant-baseline="middle"
+                    font-family="'Lucida Sans', Geneva, Verdana, sans-serif"
+                    font-weight="bold"
+                    font-size="72"
+                    fill="#ffffff"
+                  >
+                    <tspan style="opacity: 0; animation: fadeIn 2s forwards; animation-delay: 0s;">F</tspan>
+                    <tspan style="opacity: 0; animation: fadeIn 2s forwards; animation-delay: 0.15s;">I</tspan>
+                    <tspan style="opacity: 0; animation: fadeIn 2s forwards; animation-delay: 0.3s;">Z</tspan>
+                    <tspan style="opacity: 0; animation: fadeIn 2s forwards; animation-delay: 0.45s;">Z</tspan>
+                    <tspan> </tspan>
+                    <tspan style="opacity: 0; animation: fadeIn 2s forwards; animation-delay: 0.6s;">Y</tspan>
+                    <tspan style="opacity: 0; animation: fadeIn 2s forwards; animation-delay: 0.75s;">O</tspan>
+                    <tspan style="opacity: 0; animation: fadeIn 2s forwards; animation-delay: 0.9s;">U</tspan>
+                    <tspan style="opacity: 0; animation: fadeIn 2s forwards; animation-delay: 1.05s;">R</tspan>
+                    <tspan> </tspan>
+                    <tspan style="opacity: 0; animation: fadeIn 2s forwards; animation-delay: 1.2s;">B</tspan>
+                    <tspan style="opacity: 0; animation: fadeIn 2s forwards; animation-delay: 1.35s;">I</tspan>
+                    <tspan style="opacity: 0; animation: fadeIn 2s forwards; animation-delay: 1.5s;">Z</tspan>
+                  </text>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Additional Features -->
+            <div class="row mt-5 pt-4 border-top" style="border-color: #eee !important;">
+              <div class="col-md-4 text-center mb-4 mb-md-0">
+                <i class="bi bi-lightbulb education-icon"></i>
+                <h5 class="text-dark mb-2">Innovative Learning</h5>
+                <p class="description-text small">Cutting-edge educational technology</p>
+              </div>
+              <div class="col-md-4 text-center mb-4 mb-md-0">
+                <i class="bi bi-people education-icon"></i>
+                <h5 class="text-dark mb-2">Expert Instructors</h5>
+                <p class="description-text small">Learn from industry professionals</p>
+              </div>
+              <div class="col-md-4 text-center">
+                <i class="bi bi-award education-icon"></i>
+                <h5 class="text-dark mb-2">Certified Programs</h5>
+                <p class="description-text small">Earn recognized certifications</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+    <!-- About End -->
+
+
+
+<!-- Training Section End -->
+<section class="feature-section">
+    <!-- Left Text -->
+    <div class="feature-text">
+        <h1>Why You Should Choose Our Services</h1>
+        <p>
+            At <strong>GITS</strong>, we believe in combining innovation,
+            expertise, and mentorship to deliver solutions that truly make a difference.
+            Whether it’s empowering students through hands-on training, building
+            cutting-edge digital solutions, or providing expert consultancy, we are
+            committed to helping our clients and learners achieve their goals.
+        </p>
+    </div>
+
+    <!-- Right Stats -->
+    <div class="feature-stats">
+        <!-- Counters -->
+        <div class="counters">
+            <div class="counter-box">
+                <h1 class="counter" data-target="10">0+</h1>
+                <p>Satisfied Clients</p>
+            </div>
+            <div class="counter-box">
+                <h1 class="counter" data-target="40">0+</h1>
+                <p>Complete Projects</p>
+            </div>
+        </div>
+
+        <!-- Progress Bars -->
+        <div class="progress-container">
+            <div class="progress-item">
+                <div class="label">
+                    <span>Experience</span>
+                    <span class="progress-value">0%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 90%;" aria-valuenow="90"></div>
+                </div>
+            </div>
+
+            <div class="progress-item">
+                <div class="label">
+                    <span>Work Done</span>
+                    <span class="progress-value">0%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 95%;" aria-valuenow="95"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Service Start -->
+     <div class="container-fluid service pt-6 pb-6">
+    <div class="container">
+           <div class="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+            <h1 class="display-6 text-uppercase mb-5">Projects</h1>
+            </div>
+        <div class="row  g-3 projectitems">
+            <!-- Project 1: SVREC -->
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="service-item">
+                    <div class="service-inner pb-5">
+                        <div class="service-text px-5 pt-4">
+                            <h5 class="text-uppercase text-center">SVREC</h5>
+                            <p>SVREC is an engineering college in Andhra Pradesh offering quality technical education.</p>
+                        </div>
+                        <a class="btn btn-light px-3" href="https://svrec.ac.in/" target="_blank">Read More<i class="bi bi-chevron-double-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: Enrich -->
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                <div class="service-item">
+                    <div class="service-inner pb-5">
+                        <div class="service-text px-5 pt-4">
+                            <h5 class="text-uppercase text-center">Enrich</h5>
+                            <p>EnrichBiz.ai provides AI-driven solutions to automate workflows and optimize business efficiency.</p>
+                        </div>
+                        <a class="btn btn-light px-3" href="https://enrichbiz.ai/" target="_blank">Read More<i class="bi bi-chevron-double-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: Ammaodi -->
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="service-item">
+                    <div class="service-inner pb-5">
+                        <div class="service-text px-5 pt-4">
+                            <h5 class="text-uppercase text-center">Ammaodi</h5>
+                            <p>Amma Odi is a trust helping underprivileged children, elderly, and communities.</p>
+                        </div>
+                        <a class="btn btn-light px-3" href="https://ammaodi.com/" target="_blank">Read More<i class="bi bi-chevron-double-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            
+        </div>
+    </div>
+  </div>
+    <!-- Service End -->
+
+
+    <!-- Appoinment Start -->
+   <div id="appointment" class="container-fluid appointment mt-6 mb-6 py-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container pt-5">
+        <div class="row gy-5 gx-0">
+            <!-- Left Column: Appointment Info -->
+            <div class="col-lg-6 pe-lg-5 wow fadeIn" data-wow-delay="0.3s">
+                <h1 class="display-6 text-uppercase mb-4">Online Appointment Scheduling</h1>
+                <p class="text mb-5 wow fadeIn" data-wow-delay="0.4s">We are offering online appointments to connect conveniently and discuss your needs.</p>
+                <!-- Office Address -->
+                <div class="d-flex align-items-start wow fadeIn" data-wow-delay="0.5s">
+                    <div class="btn-lg-square appinicon">
+                        <i class="bi bi-geo-alt text-white fs-3"></i>
+                    </div>
+                    <div class="ms-3">
+                        <h6 class="text text-uppercase">Office Address</h6>
+                        <span class="text">Nandyal, Kurnool</span>
+                    </div>
+                </div>
+                <hr class="bg-body">
+                <!-- Office Time -->
+                <div class="d-flex align-items-start wow fadeIn" data-wow-delay="0.6s">
+                    <div class="btn-lg-square appinicon">
+                        <i class="bi bi-clock text-white fs-3"></i>
+                    </div>
+                    <div class="ms-3">
+                        <h6 class="text text-uppercase">Office Time</h6>
+                        <span class="text">Mon-Fri 09am-05pm, Sat & Sun Closed</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Appointment Form -->
+            <div class="col-lg-6 mb-n5 wow fadeIn" data-wow-delay="0.7s">
+                <div class="bg-white p-5">
+                    <h2 class="text-uppercase mb-4">Online Appointment</h2>
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <div class="form-floating">
+                                <input type="text" class="form-control border-0 bg-light" id="name" placeholder="Your Name">
+                                <label for="name">Your Name</label>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="form-floating">
+                                <input type="email" class="form-control border-0 bg-light" id="mail" placeholder="Your Email">
+                                <label for="mail">Your Email</label>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="form-floating">
+                                <input type="text" class="form-control border-0 bg-light" id="mobile" placeholder="Your Mobile">
+                                <label for="mobile">Your Mobile</label>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="form-floating">
+                                <select class="form-control form-select border-0 bg-light" id="service">
+                                    <option value="Training&Internship" selected>Training & Internship</option>
+                                    <option value="Web Development">Web Development</option>
+                                    <option value="Mobile Apps">Mobile Apps</option>
+                                    <option value="Internship">Internship</option>
+                                </select>
+                                <label for="service">Choose A Service</label>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="form-floating">
+                                <textarea class="form-control border-0 bg-light" placeholder="Leave a message here" id="message" style="height: 130px"></textarea>
+                                <label for="message">Message</label>
+                            </div>
+                        </div>
+                        <div class="col-12 text-center">
+                            <button class="btn sub-btn w-100 py-3" type="submit">Submit Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Appoinment End -->
+
+
+<!-- Internship Start -->
+<div class="container-fluid internship-section pt-6 pb-6">
+  <div class="container">
+    <div class="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+      <h1 class="display-6 text-uppercase mb-5">Internship</h1>
+    </div>
+    <div class="row g-4">
+
+      <!-- .Net Internship -->
+      <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+        <div class="internship-card text-center p-4">
+          <div class="internship-icon">
+            <i class="bi bi-shield-check"></i>
+          </div>
+          <h5 class="mb-1">.Net</h5>
+          <span class="text-muted">Web Development</span>
+          <a class="btn get-started-btn mt-3" href="internoppur.html">Get Started</a>
+        </div>
+      </div>
+
+      <!-- Javascript Internship -->
+      <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.4s">
+        <div class="internship-card text-center p-4">
+          <div class="internship-icon">
+            <i class="bi bi-code-slash"></i>
+          </div>
+          <h5 class="mb-1">Javascript</h5>
+          <span class="text-muted">React with JS</span>
+          <a class="btn get-started-btn mt-3" href="internoppur.html">Get Started</a>
+        </div>
+      </div>
+
+      <!-- Web Development -->
+      <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+        <div class="internship-card text-center p-4">
+          <div class="internship-icon">
+            <i class="bi bi-globe2"></i>
+          </div>
+          <h5 class="mb-1">Web Development</h5>
+          <span class="text-muted">Full Stack Python Development</span>
+          <a class="btn get-started-btn mt-3" href="internoppur.html">Get Started</a>
+        </div>
+      </div>
+
+      <!-- Android -->
+      <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.6s">
+        <div class="internship-card text-center p-4">
+          <div class="internship-icon">
+            <i class="bi bi-phone"></i>
+          </div>
+          <h5 class="mb-1">Android</h5>
+          <span class="text-muted">Full Stack Mobile Development</span>
+          <a class="btn get-started-btn mt-3" href="internoppur.html">Get Started</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<!-- Internship End -->
+
+
+    <!-- Testimonial Start -->
+    <!-- Testimonial Start -->
+<div class="container-fluid pt-5 pb-5">
+    <div class="container-fluid ">
+        <div class="text-center mx-auto" style="max-width: 600px;">
+            <h1 class="display-6 text-uppercase mb-5">What They’re Talking About Our Service</h1>
+        </div>
+    
+        <div class="row g-5 align-items-center">
+            <!-- Testimonial Images Section -->
+            <div class="col-lg-5">
+                <div class="testimonial-img">
+                    <div class="animate__animated animate__flip animate__delay-1s">
+                        <img class="img-fluid bg-white svrecimg" src="img/svreclogo.jpg" alt="SVREC Engineering College Logo">
+                    </div>
+                    <div class="animate__animated animate__flip animate__delay-2s">
+                        <img class="img-fluid" src="img/ammaodilogo.png" alt="Amma Odi Trust Logo">
+                    </div>
+                    <div class="animate__animated animate__flip animate__delay-3s">
+                        <img class="img-fluid" src="img/enrichlogo.png" alt="EnrichBiz.ai Logo">
+                    </div>
+                    
+                </div>
+            </div>
+
+            <!-- Testimonial Carousel Section -->
+            <div class="col-lg-7 text-secondary bg-light">
+                <div class="owl-carousel testimonial-carousel">
+                    <!-- SVREC Testimonial -->
+                    <div class="testimonial-item">
+                        <div class="d-flex align-items-center mb-4">
+                            <img class="img-fluid" src="img/svreclogo.jpg" alt="SVREC Logo">
+                            <div class="ms-3">
+                                <h5 class="text-uppercase">SVREC</h5>
+                                <span>Education</span>
+                            </div>
+                        </div>
+                        <p class="fs-5">SVREC is an engineering college in Andhra Pradesh offering quality technical education.</p>
+                    </div>
+
+                    <!-- Amma Odi Testimonial -->
+                    <div class="testimonial-item">
+                        <div class="d-flex align-items-center mb-4">
+                            <img class="img-fluid" src="img/ammaodilogo.png" alt="Amma Odi Logo">
+                            <div class="ms-3">
+                                <h5 class="text-uppercase">AMMA ODI</h5>
+                                <span>Non-Profit</span>
+                            </div>
+                        </div>
+                        <p class="fs-5">Amma Odi is a trust helping underprivileged children, elderly, and communities.</p>
+                    </div>
+
+                    <!-- EnrichBiz.ai Testimonial -->
+                    <div class="testimonial-item">
+                        <div class="d-flex align-items-center mb-4">
+                            <img class="img-fluid" src="img/enrichlogo.png" alt="EnrichBiz.ai Logo">
+                            <div class="ms-3">
+                                <h5 class="text-uppercase">ENRICH</h5>
+                                <span>Technology Solutions</span>
+                            </div>
+                        </div>
+                        <p class="fs-5">EnrichBiz.ai provides AI-driven solutions to automate workflows and optimize business efficiency.</p>
+                    </div>
+                </div>
+            </div>
+        
+    </div>
+
+    </div>
+</div> 
+<!-- Testimonial End -->
+
+    <!-- Testimonial End -->
+   
+
+
+ <!-- Newsletter Start -->
+<div class="container-fluid newsletter mt-6 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container-fluid pb-5">
+        <div class="bg-white newscontent p-5 mb-5">
+            <div class="row g-5">
+                <div class="col-md-6 wow fadeIn" data-wow-delay="0.3s">
+                    <h1 class="display-6 text-uppercase textnews mb-4">Subscribe to Our Newsletter</h1>
+                    <div class="d-flex">
+                        <i class="far fa-envelope-open fa-3x mailicon me-4"></i>
+                        <p class="fst-italic textinfo mb-0">
+                            Stay connected with <strong>GITS</strong> and never miss an update!  
+                            Our newsletter is designed to keep you informed, inspired, and ahead of the curve.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 wow fadeIn" data-wow-delay="0.5s">
+                    <form action="#" method="post">
+                        <div class="form-floating mb-3">
+                            <input type="email" class="form-control border-0 bg-light" id="mail" name="email" placeholder="Your Email" required>
+                            <label for="mail">Your Email</label>
+                        </div>
+                        <button class="btn btncolor w-100 py-3" type="submit">Submit Now</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Newsletter End --></section>
+
+<!-- Footer Start -->
+<div class="container-fluid footer py-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container py-5">
+        <div class="row justify-content-center text-center">
+            <!-- Our Office Section -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="text-uppercase color mb-4">Our Office</h5>
+                <p class="mb-2 text-content det"><i class="fa fa-map-marker-alt loc me-3"></i>Nandyal, Kurnool</p>
+                <p class="mb-2 text-content det"><i class="fa fa-phone-alt call me-3"></i>+91 94940 46448</p>
+                <p class="mb-2 text-content det"><i class="fa fa-envelope mail me-3"></i>gits.send@gmail.com</p>
+                <div class="d-flex pt-3 justify-content-center">
+                    <a class="btn btn-square btn-light me-2 twitbtn" href="https://twitter.com" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-square btn-light me-2 facbtn" href="https://facebook.com" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-square btn-light me-2 youbtn" href="https://youtube.com" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a class="btn btn-square btn-light me-2 linbtn" href="https://linkedin.com" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <!-- Quick Links Section -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="text-uppercase color Quick mb-4">Quick Links</h5>
+                <div class="QuickLinks">
+                <a class="btn btn-link text-content" href="about.html">About Us</a>
+                <a class="btn btn-link text-content" href="contact.html">Contact Us</a>
+                <a class="btn btn-link text-content" href="Training&intern.html">Our Services</a>
+                <a class="btn btn-link text-content" href="internoppur.html">Internship Opportunities</a>
+                <a class="btn btn-link text-content" href="about.html">Support</a>
+                </div>
+            </div>
+            <!-- Business Hours Section -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="text-uppercase color mb-4">Business Hours</h5>
+                <p class="text-uppercase text-content mb-0">Monday - Friday</p>
+                <p>09:00 am - 05:00 pm</p>
+                <p class="text-uppercase text-content mb-0">saturday & Sunday</p>
+                <p>Closed</p>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Footer End -->
+
+<!-- Copyright Start -->
+<div class="Copyright">
+    &copy; <a class="fw-semi-bold copytext" href="#">GITS</a>, All Right Reserved.
+</div>
+<!-- Copyright End -->
+
+
+
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-success btn-lg-square back-to-top rounded-pill">
+    <i class="bi bi-arrow-up"></i>
+</a>
+
+<!-- JavaScript Libraries -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+<script src="lib/waypoints/waypoints.min.js"></script>
+<script src="lib/counterup/counterup.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="lib/wow/wow.min.js"></script>
+<script src="lib/easing/easing.min.js"></script>
+<script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+<!-- Main JS (must come last) -->
+<script>
+  // Initialize WOW.js for animations
+  new WOW().init();
+
+  // Animate counters
+  const counters = document.querySelectorAll(".counter");
+  counters.forEach(counter => {
+    const updateCounter = () => {
+      const target = +counter.getAttribute("data-target");
+      const current = +counter.innerText;
+      const increment = target / 200;
+
+      if (current < target) {
+        counter.innerText = Math.ceil(current + increment);
+        setTimeout(updateCounter, 20);
+      } else {
+        counter.innerText = target;
+      }
+    };
+    updateCounter();
+  });
+
+  // Animate progress bars
+  const progressBars = document.querySelectorAll(".progress-bar");
+  const progressValues = document.querySelectorAll(".progress-value");
+
+  progressBars.forEach((bar, i) => {
+    const target = +bar.getAttribute("aria-valuenow");
+    let width = 0;
+    const interval = setInterval(() => {
+      if (width >= target) {
+        clearInterval(interval);
+      } else {
+        width++;
+        bar.style.width = width + "%";
+        progressValues[i].innerText = width + "%";
+      }
+    }, 20);
+  });
+
+    
+document.addEventListener("DOMContentLoaded", function () {
+    let currentPage = window.location.pathname.split("/").pop();
+    if (currentPage === "" || currentPage === "/") currentPage = "index.html"; // default to home
+
+    // Remove active class from all links
+    document.querySelectorAll(".navbar-nav a").forEach(link => {
+        link.classList.remove("active");
+    });
+
+    // Loop again and add active only to the correct link
+    document.querySelectorAll(".navbar-nav a").forEach(link => {
+        let href = link.getAttribute("href");
+
+        if (href === currentPage) {
+            // Highlight this link
+            link.classList.add("active");
+
+            // If inside a dropdown → highlight parent too
+            let parent = link.closest(".dropdown");
+            if (parent) {
+                parent.querySelector(".nav-link").classList.add("active");
+            }
+        }
+    });
+});
+</script>
+
+
+<script src="js/main.js"></script>
+</body>
+</html>
